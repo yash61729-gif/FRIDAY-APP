@@ -1,0 +1,5 @@
+#!/bin/bash
+# STARK INDUSTRIES F.R.I.D.A.Y. AUTO LAUNCHER FOR IPAD & MAC
+cd "$(dirname "$0")"
+source venv/bin/activate
+python main.py

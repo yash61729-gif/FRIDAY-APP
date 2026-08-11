@@ -1,0 +1,48 @@
+
+# 2026-08-09 20:00:26.577458
++y
+
+# 2026-08-09 20:00:35.419474
++yes
+
+# 2026-08-09 20:01:14.585731
++I have an existing Python terminal-based AI assistant called FRIDAY.
++
++DO NOT MODIFY ANY FILES YET.
++
++I want to eventually turn FRIDAY into a polished macOS desktop application, but first I need you to understand the existing project.
++
++Inspect the project structure and explain:
++
++1. What main.py does.
++2. How the application starts.
++3. How the brain/AI system works.
++4. Which LLM/model it uses.
++5. How voice input works.
++6. How text-to-speech works.
++7. How memory works.
++8. How commands/actions work.
++9. What is inside the ui/ folder.
++10. What ultron-orb-ui is.
++11. Which existing components can be reused for a GUI.
++12. What dependencies are required.
++13. The safest architecture for adding a PySide6 desktop GUI without breaking the current terminal version.
++
++Do not edit, create, delete, rename, or overwrite anything.
++
++Give me an architecture diagram and a step-by-step implementation plan only.
+
+# 2026-08-09 20:01:19.865314
++yes
+
+# 2026-08-09 20:01:48.018863
++a
+
+# 2026-08-09 20:12:47.745537
++hello
+
+# 2026-08-09 20:17:50.029307
++a
+
+# 2026-08-09 20:18:45.011336
++/exit

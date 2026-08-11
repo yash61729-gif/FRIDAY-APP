@@ -1,0 +1,109 @@
+{
+    "user_name": "Adarsh",
+    "assistant_name": "F.R.I.D.A.Y.",
+    "custom_facts": {
+        "creator": "Adarsh",
+        "age": 16,
+        "class": "Class 10 Student (10th Board Exam Prep)",
+        "role": "Class 10 Student, AI Developer & Video Editor",
+        "skills": [
+            "AI Engineering",
+            "Machine Learning",
+            "Video Editing",
+            "Coding"
+        ],
+        "laptop_owner": "Adarsh",
+        "hardware": "Adarsh's MacBook Air (Apple Silicon)",
+        "ipad_device": "iPad 5th Gen (connected via iTerminal & Web Portal)",
+        "subscriptions": "JioHotstar ('movies' profile)",
+        "favorite_movies": [
+            "Iron Man",
+            "The Amazing Spider-Man",
+            "Avengers Endgame"
+        ],
+        "wake_word": "Friday",
+        "voice_persona": "F.R.I.D.A.Y. HD Female Neural Voice"
+    },
+    "history": [
+        {
+            "user": "next song",
+            "jarvis": ""
+        },
+        {
+            "user": "next song",
+            "jarvis": ""
+        },
+        {
+            "user": "look at me",
+            "jarvis": ""
+        },
+        {
+            "user": "next song",
+            "jarvis": ""
+        },
+        {
+            "user": "next song",
+            "jarvis": ""
+        },
+        {
+            "user": "next song",
+            "jarvis": ""
+        },
+        {
+            "user": "next song",
+            "jarvis": ""
+        },
+        {
+            "user": "analyze my screen",
+            "jarvis": ""
+        },
+        {
+            "user": "play iron man",
+            "jarvis": ""
+        },
+        {
+            "user": "play iron  man",
+            "jarvis": ""
+        },
+        {
+            "user": "play iron man",
+            "jarvis": ""
+        },
+        {
+            "user": "what's happening over the world",
+            "jarvis": ""
+        },
+        {
+            "user": "analyze my screen",
+            "jarvis": ""
+        },
+        {
+            "user": "search amity patna",
+            "jarvis": ""
+        },
+        {
+            "user": "i want to watch a movie",
+            "jarvis": ""
+        },
+        {
+            "user": "/exit",
+            "jarvis": ""
+        },
+        {
+            "user": "hello friday",
+            "jarvis": ""
+        },
+        {
+            "user": "open youtube",
+            "jarvis": ""
+        },
+        {
+            "user": "hello friday",
+            "jarvis": ""
+        },
+        {
+            "user": "what can you do",
+            "jarvis": ""
+        }
+    ]
+}
